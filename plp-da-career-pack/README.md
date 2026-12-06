@@ -10,7 +10,7 @@
   * Capstone (Track B — Fintech & Mobile Money): [https://github.com/hp50021225/plp-capstone-b-harith-parvez](https://github.com/hp50021225/plp-capstone-b-harith-parvez)
   * Pinned Assignment 1 (Week 5 PesaPap Growth Analytics): `https://github.com/hp50021225/plp-da-a7-pesapap-growth-analytics` *(update if your repo URL differs)*
   * Pinned Assignment 2 (Earlier PLP Data Analytics Assignment): `https://github.com/hp50021225/<your-second-pinned-repo>`
-* **LinkedIn Capstone Post: https://link.in/p/d2CcFAB
+* **LinkedIn Capstone Post: https://lnkd.in/p/d2CcFAB
 
 ## Career Pack Contents
 * [`cv/Harith_Parvez_CV.pdf`](cv/Harith_Parvez_CV.pdf) — Updated CV featuring a **Data Analytics Projects** section written with action, tool, and quantified results.
